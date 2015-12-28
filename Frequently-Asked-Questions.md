@@ -6,12 +6,12 @@
 ## Setting up the plugin
 
 Setting up the git plugin is quite simple. 
-After you've installed it, hover over the **Settings** menu, and click **Git**. A new window will appear, allowing you to specify the name and email of the author of the commits of the repository.
-![](http://i.imgur.com/jmwUqkp.png)
+After you've installed it, hover over the **Git** menu, and click **Settings**. The settings object will be selected in the Object Inspector.
+![](http://i.imgur.com/jn3ezN2.png)
 
 
 ## Contributing
-I've made it easier for people to contribute to the plugin by commenting out the code. Almost every important method is commented, and some are documented too.
+I've made it easier for people to contribute to the plugin by commenting out the code. Almost every important method is commented, and some less important ones are documented too.
 
 To contribute, follow these steps:
 - Fork the repository
